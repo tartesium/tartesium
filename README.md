@@ -109,14 +109,13 @@ The initial focus is building a deterministic event core capable of:
 
 ---
 
-## Website
-
-https://tartesium.com
-
----
-
 ## Author
 
-Tartesium is created and developed by
+Antonio Cala Hurtado  
+AI / Data / Systems Engineering  
 
-**Antonio Cala Hurtado**
+LinkedIn  
+https://www.linkedin.com/in/antoniocalahurtado/
+
+Website  
+https://tartesium.com
