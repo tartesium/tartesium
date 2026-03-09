@@ -5,9 +5,7 @@
 
 <h1 align="center">Tartesium</h1>
 
-<p align="center">
-<b>Event Intelligence Platform</b>
-</p>
+<p align="center"><b>Event Intelligence Platform</b></p>
 
 <p align="center">
 Understanding complex systems through the events they generate
@@ -23,13 +21,15 @@ Understanding complex systems through the events they generate
 
 Tartesium is an experimental platform exploring how complex systems can be understood through the events they generate.
 
-Modern systems produce streams of events, signals and interactions. Extracting structure and meaning from those streams is difficult. Tartesium explores a different approach: understanding systems through the history of their events.
+Modern systems continuously produce streams of events, signals and interactions. Extracting structure and meaning from those streams remains difficult.
+
+Tartesium explores a different perspective: understanding systems through the history of their events.
 
 ## Vision
 
-The vision of Tartesium is to enable systems capable of reconstructing structure, patterns and knowledge from event histories.
+The long‑term vision of Tartesium is to enable systems capable of reconstructing structure, patterns and knowledge from event histories.
 
-By observing how events connect over time, systems can reveal causal relationships, emergent behaviour and deeper insight into complex environments.
+By observing how events connect over time, systems can uncover causal relationships, emergent behaviour and deeper insights into complex environments.
 
 ## Core Principles
 
@@ -37,7 +37,7 @@ By observing how events connect over time, systems can reveal causal relationshi
 System history is represented as immutable streams of events.
 
 **State as Projection**  
-State is reconstructed from event histories.
+State is reconstructed deterministically from event histories.
 
 **Deterministic Reconstruction**  
 The same events must always reconstruct the same state.
