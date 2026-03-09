@@ -112,10 +112,9 @@ The initial focus is building a deterministic event core capable of:
 ## Author
 
 Antonio Cala Hurtado  
-AI / Data / Systems Engineering  
 
 LinkedIn  
-https://www.linkedin.com/in/antoniocalahurtado/
+www.linkedin.com/in/antonio-cala-hurtado-92681a28
 
 Website  
 https://tartesium.com
