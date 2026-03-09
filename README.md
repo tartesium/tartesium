@@ -1,8 +1,10 @@
 <p align="center">
-  <img src="assets/tartesium_banner.png">
+  <img src="assets/tartesium_banner.png" width="900">
 </p>
 
-<h1 align="center">Tartesium</h1>
+<p align="center">
+  <img src="assets/tartesium_logo_full.png" width="420">
+</p>
 
 <p align="center">
 <b>Event Intelligence Platform</b>
@@ -18,7 +20,7 @@ Understanding complex systems through the events they generate
 <img src="https://img.shields.io/badge/architecture-event--driven-green">
 </p>
 
-<h2>Overview</h2>
+## Overview
 
 Tartesium is an experimental platform exploring how complex systems can be understood through the events they generate.
 
@@ -28,7 +30,7 @@ Tartesium explores a different approach: understanding systems through the histo
 
 Instead of treating events as secondary artifacts such as logs or telemetry, Tartesium treats them as the fundamental representation of system behavior.
 
-<h2>Vision</h2>
+## Vision
 
 The long-term vision of Tartesium is to enable a new generation of systems capable of understanding complex environments through event histories.
 
@@ -36,24 +38,24 @@ By reconstructing structure from events, systems can move beyond static represen
 
 This opens the door to more explainable, interpretable and adaptive forms of intelligence.
 
-<h2>Core Principles</h2>
+## Core Principles
 
-<b>Events as Source of Truth</b>
+**Events as Source of Truth**
 System history is represented through immutable streams of events.
 
-<b>State as Projection</b>
+**State as Projection**
 State is not stored as the primary truth but reconstructed from event histories.
 
-<b>Deterministic Reconstruction</b>
+**Deterministic Reconstruction**
 Given the same sequence of events, the same state must always be reconstructed.
 
-<b>Explainability by Design</b>
+**Explainability by Design**
 Insights must always be traceable back to observable events.
 
-<b>Evaluation Separated from Action</b>
+**Evaluation Separated from Action**
 Tartesium focuses on understanding systems rather than executing actions.
 
-<h2>Architecture Vision</h2>
+## Architecture Vision
 
 At a conceptual level, Tartesium focuses on building a deterministic event core capable of:
 
@@ -64,7 +66,7 @@ At a conceptual level, Tartesium focuses on building a deterministic event core 
 
 The architecture is designed to remain domain-agnostic so the same core can be applied to different types of complex systems.
 
-<h2>Research Areas</h2>
+## Research Areas
 
 The project explores ideas at the intersection of several fields:
 
@@ -75,7 +77,7 @@ The project explores ideas at the intersection of several fields:
 • Causal reasoning
 • System observability
 
-<h2>Status</h2>
+## Status
 
 Tartesium is currently in early-stage development.
 
@@ -83,10 +85,11 @@ The initial focus is building the deterministic event core that will serve as th
 
 The source code is not public at this stage.
 
-<h2>Website</h2>
+## Website
 
 https://tartesium.com
 
-<h2>Author</h2>
+## Author
 
-Tartesium is created and developed by <b>Antonio Cala Hurtado</b>
+Tartesium is created and developed by
+**Antonio Cala Hurtado**
