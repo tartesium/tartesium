@@ -121,5 +121,3 @@ https://tartesium.com
 Tartesium is created and developed by
 
 **Antonio Cala Hurtado**
-
-AI / Data / Systems Engineering
