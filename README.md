@@ -31,7 +31,9 @@ The platform focuses on a deterministic event core capable of:
 
 Tartesium is currently in early-stage development.
 
-The initial focus is building the deterministic event core that will serve as the foundation for future intelligence capabilities.
+The architecture and core concepts are being actively designed and implemented.
+
+The source code is not public at this stage.
 
 ## Website
 
