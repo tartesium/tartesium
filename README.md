@@ -41,10 +41,10 @@ Instead of modelling systems purely through state or static data, Tartesium focu
 
 From this perspective:
 
-• events represent observable system facts  
-• event histories form an immutable system record  
-• system state can be reconstructed deterministically from events  
-• higher-level intelligence can emerge from analysing event structures over time  
+• Events represent observable system facts  
+• Event histories form an immutable system record  
+• System state can be reconstructed deterministically from events  
+• Higher-level intelligence can emerge from analysing event structures over time  
 
 This approach provides a foundation for understanding systems in a more explainable and structurally grounded way.
 
@@ -56,11 +56,11 @@ Tartesium explores how artificial intelligence can reason about **dynamic event 
 
 This opens the door to future capabilities such as:
 
-• causal inference from event histories  
-• event-driven machine learning  
-• explainable system intelligence  
-• predictive modelling over event streams  
-• structural analysis of complex systems  
+• Causal inference from event histories  
+• Event-driven machine learning  
+• Explainable system intelligence  
+• Predictive modelling over event streams  
+• Structural analysis of complex systems  
 
 The goal is not simply to process events, but to **extract intelligence from the structure of event histories**.
 
@@ -89,10 +89,10 @@ Tartesium focuses on understanding systems rather than executing actions.
 
 Tartesium investigates how event-centric architectures can support future AI systems capable of:
 
-• reasoning over event histories  
-• modelling causal structures  
-• understanding system behaviour over time  
-• generating explainable insights from complex environments  
+• Reasoning over event histories  
+• Modelling causal structures  
+• Understanding system behaviour over time  
+• Generating explainable insights from complex environments  
 
 The long-term vision is to explore **event intelligence as a foundation for AI systems that understand complex systems**.
 
@@ -104,9 +104,9 @@ Tartesium is currently in **early-stage development**.
 
 The initial focus is building a deterministic event core capable of:
 
-• storing immutable event streams  
-• reconstructing system state from events  
-• enabling explainable analysis of system behaviour  
+• Storing immutable event streams  
+• Reconstructing system state from events  
+• Enabling explainable analysis of system behaviour  
 
 ---
 

@@ -1,0 +1,10 @@
+# Ignore everything by default
+*
+
+# Keep this file tracked
+!.gitignore
+
+# Keep public files
+!README.md
+!assets/
+!assets/**
