@@ -4,7 +4,7 @@
   <img src="assets/tartesium_banner.png" width="900">
 </p>
 
-**Event Intelligence for understanding complex systems through immutable event histories.**
+**Event Intelligence for understanding complex systems.**
 
 Tartesium is an experimental architecture concept exploring how complex system behavior can be understood through structured event histories rather than static state snapshots.
 
@@ -36,17 +36,17 @@ Instead of asking *"what is the current state?"*, the approach asks:
 
 Most modern systems optimize for:
 
-- transaction execution
-- operational state
-- throughput and performance
+- Transaction execution
+- Operational state
+- Throughput and performance
 
 But they rarely optimize for **explainable understanding of how behavior emerges over time**.
 
 Tartesium investigates an alternative approach where:
 
-- history is preserved as **first-class data**
-- system state becomes a **projection of event history**
-- insights remain **traceable to observable facts**
+- History is preserved as **first-class data**
+- System state becomes a **projection of event history**
+- Insights remain **traceable to observable facts**
 
 This allows analysis that is deterministic, reproducible, and explainable.
 
@@ -94,9 +94,9 @@ Key assumptions:
 
 This framing favors:
 
-- traceability
-- deterministic reconstruction
-- explainable analysis
+- Traceability
+- Deterministic reconstruction
+- Explainable analysis
 
 ---
 
@@ -126,10 +126,10 @@ However, the Event Intelligence model provides a strong structural foundation fo
 
 Immutable event histories create structured temporal datasets that can support:
 
-- predictive modeling over event streams
-- anomaly detection in behavioral patterns
-- causal inference over temporal sequences
-- explainable AI grounded in observable events
+- Predictive modeling over event streams
+- Anomaly detection in behavioral patterns
+- Causal inference over temporal sequences
+- Explainable AI grounded in observable events
 
 In this architecture:
 
@@ -167,10 +167,10 @@ Tartesium aligns conceptually with:
 
 Potential analysis capabilities include:
 
-- causal inference from event histories
-- predictive modeling over event streams
-- structural behavior analysis over time
-- explainable intelligence grounded in system events
+- Causal inference from event histories
+- Predictive modeling over event streams
+- Structural behavior analysis over time
+- Explainable intelligence grounded in system events
 
 ---
 
@@ -228,9 +228,9 @@ Tartesium is currently in **early conceptual development**.
 
 Current technical focus:
 
-- immutable event stream storage
-- deterministic state reconstruction
-- explainable behavior analysis primitives
+- Immutable event stream storage
+- Deterministic state reconstruction
+- Explainable behavior analysis primitives
 
 ---
 
@@ -238,11 +238,11 @@ Current technical focus:
 
 Planned exploration areas include:
 
-- formalizing a minimal event model and schema conventions
-- defining deterministic projection patterns
-- establishing evaluation criteria for explainability
-- publishing reference experiments on synthetic and real event datasets
-- investigating AI-driven analysis over structured event histories
+- Formalizing a minimal event model and schema conventions
+- Defining deterministic projection patterns
+- Establishing evaluation criteria for explainability
+- Publishing reference experiments on synthetic and real event datasets
+- Investigating AI-driven analysis over structured event histories
 
 ---
 
