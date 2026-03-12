@@ -52,6 +52,14 @@ This allows analysis that is deterministic, reproducible, and explainable.
 
 ---
 
+## Publication Scope
+
+This repository intentionally focuses on the conceptual and research layers of Event Intelligence.
+
+Implementation details, experimental systems, and internal technical designs are not currently published.
+
+---
+
 ## Concept Model
 
 Event Intelligence model:
@@ -175,15 +183,6 @@ Current public repository surface:
 ├── README.md
 └── assets/
     └── tartesium_banner.png
-```
-
-Future versions of the repository may include:
-
-```text
-/models
-/experiments
-/docs
-/examples
 ```
 
 ---
