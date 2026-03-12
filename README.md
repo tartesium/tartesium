@@ -174,6 +174,41 @@ Potential analysis capabilities include:
 
 ---
 
+## Research Directions
+
+Tartesium is currently an exploratory architecture concept.  
+Future work will focus on investigating how Event Intelligence can be formalized and applied to real-world systems.
+
+Potential research directions include:
+
+**Event model formalization**
+
+Define a minimal, domain-agnostic event model capable of representing observable system facts across heterogeneous environments.
+
+**Deterministic state projections**
+
+Explore projection mechanisms that reconstruct system state deterministically from immutable event histories.
+
+**Explainability grounded in events**
+
+Investigate how explanations of system behavior can be derived directly from event structures rather than opaque models.
+
+**Temporal pattern analysis**
+
+Study how structural patterns in event sequences reveal system dynamics and emergent behavior.
+
+**Causal inference over event streams**
+
+Evaluate methods for identifying causal relationships between events in complex system histories.
+
+**AI-assisted analysis of event histories**
+
+Explore how machine learning models can operate on structured event histories to support prediction, anomaly detection, and pattern discovery.
+
+In this research direction, Event Intelligence acts as the structural foundation upon which analytical and AI-based techniques can operate.
+
+---
+
 ## Repository Structure
 
 Current public repository surface:
