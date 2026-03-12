@@ -1,12 +1,14 @@
+# Tartesium
+
 <p align="center">
   <img src="assets/tartesium_banner.png" width="900">
 </p>
 
-# Tartesium
+**Event Intelligence for understanding complex systems through immutable event histories.**
 
-Event Intelligence for understanding complex systems through immutable event histories.
+Tartesium is an experimental architecture concept exploring how complex system behavior can be understood through structured event histories rather than static state snapshots.
 
-Tartesium is an experimental architecture concept in which system behavior is analyzed from event structure over time, not from static snapshots.
+The project investigates how event streams can serve as the primary epistemic foundation for deterministic system analysis and explainable insight generation.
 
 <p align="center">
 <img src="https://img.shields.io/badge/status-early%20development-orange">
@@ -19,21 +21,34 @@ Tartesium is an experimental architecture concept in which system behavior is an
 
 ## Overview
 
-Modern systems continuously emit events, signals, and interactions. Those event streams encode how a system evolves over time, but analysis is often built around static snapshots or predefined models.
+Modern systems continuously emit events, signals, and interactions.  
+Those event streams encode how a system evolves over time, but analysis is often built around static snapshots or predefined models.
 
-Tartesium explores Event Intelligence as a way to use immutable event histories as the primary source of truth for understanding system behavior.
+Tartesium explores **Event Intelligence** as a conceptual architecture where immutable event histories act as the primary source of truth for understanding system behavior.
+
+Instead of asking *"what is the current state?"*, the approach asks:
+
+> **What sequence of events produced this state?**
 
 ---
 
 ## Why This Project
 
-Most systems optimize for transaction execution and operational state, but not for explainable understanding of how behavior emerges over time.
+Most modern systems optimize for:
 
-Tartesium exists to investigate a deterministic, explainable approach where:
+- transaction execution
+- operational state
+- throughput and performance
 
-- history is preserved as first-class data,
-- state can be reconstructed from that history,
-- insights remain traceable to observable events.
+But they rarely optimize for **explainable understanding of how behavior emerges over time**.
+
+Tartesium investigates an alternative approach where:
+
+- history is preserved as **first-class data**
+- system state becomes a **projection of event history**
+- insights remain **traceable to observable facts**
+
+This allows analysis that is deterministic, reproducible, and explainable.
 
 ---
 
@@ -46,37 +61,80 @@ Event Intelligence model:
 Conceptual flow:
 
 ```text
-[Events] --> [Immutable History] --> [Deterministic State Projection] --> [Explainable Insight]
+[Events] -> [Immutable History] -> [Deterministic State Projection] -> [Explainable Insight]
 ```
+
+Interpretation:
+
+- **Events** represent observable facts.
+- **History** stores events as immutable sequences.
+- **State** is reconstructed deterministically from event history.
+- **Insight** emerges from analyzing event structures and temporal patterns.
 
 ---
 
 ## Core Idea
 
-The project is based on an event-centric view of systems:
+The project is based on an **event-centric view of systems**.
 
-- Events represent observable facts.
-- Event history provides an immutable record.
-- State is reconstructed as a deterministic projection of history.
-- Insight is extracted from event structures and temporal patterns.
+Key assumptions:
 
-This framing favors traceability, deterministic reconstruction, and explainable analysis.
+- Events represent **observable facts about system behavior**
+- Event history provides an **immutable record of system evolution**
+- State can be **reconstructed deterministically**
+- Insight can be extracted from **temporal event structures**
+
+This framing favors:
+
+- traceability
+- deterministic reconstruction
+- explainable analysis
 
 ---
 
 ## Core Principles
 
-- `Events as source of truth`: System history is represented as immutable event streams.
-- `State as projection`: State is reconstructed from event history.
-- `Deterministic reconstruction`: The same events always produce the same state.
-- `Explainability by design`: Every insight must be traceable to observed events.
-- `Evaluation separated from action`: Focus on understanding systems, not executing actions.
+**Events as source of truth**  
+System history is represented as immutable event streams.
+
+**State as projection**  
+State is reconstructed from event history.
+
+**Deterministic reconstruction**  
+The same events always produce the same state.
+
+**Explainability by design**  
+Every insight must be traceable to observed events.
+
+**Evaluation separated from action**  
+The focus is on understanding system behavior, not executing system actions.
+
+---
+
+## AI and Machine Learning Perspective
+
+Tartesium is not primarily an AI system.  
+However, the Event Intelligence model provides a strong structural foundation for AI-driven analysis.
+
+Immutable event histories create structured temporal datasets that can support:
+
+- predictive modeling over event streams
+- anomaly detection in behavioral patterns
+- causal inference over temporal sequences
+- explainable AI grounded in observable events
+
+In this architecture:
+
+`Event Intelligence -> Structural data layer`  
+`AI / ML models -> Analytical layer`
+
+AI operates on top of deterministic event histories, improving interpretability and traceability.
 
 ---
 
 ## Application Domains
 
-The Event Intelligence approach is intended to be domain-agnostic and applicable to event-rich environments such as:
+The Event Intelligence approach is domain-agnostic and applicable to event-rich environments such as:
 
 - Industry
 - Cybersecurity
@@ -85,11 +143,13 @@ The Event Intelligence approach is intended to be domain-agnostic and applicable
 - Tourism
 - Energy
 
+Any system where behavior unfolds through **observable events over time** can potentially benefit from this model.
+
 ---
 
 ## Architecture Perspective
 
-Tartesium aligns with:
+Tartesium aligns conceptually with:
 
 - Event-driven systems
 - Event sourcing
@@ -97,12 +157,12 @@ Tartesium aligns with:
 - Explainable intelligence
 - Causal reasoning over temporal data
 
-Potential analysis capabilities:
+Potential analysis capabilities include:
 
-- Causal inference from event histories
-- Predictive modeling over event streams
-- Structural behavior analysis over time
-- Explainable intelligence grounded in observed system facts
+- causal inference from event histories
+- predictive modeling over event streams
+- structural behavior analysis over time
+- explainable intelligence grounded in system events
 
 ---
 
@@ -117,32 +177,44 @@ Current public repository surface:
     └── tartesium_banner.png
 ```
 
+Future versions of the repository may include:
+
+```text
+/models
+/experiments
+/docs
+/examples
+```
+
 ---
 
 ## Status
 
-Tartesium is in early-stage development.
+Tartesium is currently in **early conceptual development**.
 
 Current technical focus:
 
-- Immutable event stream storage
-- Deterministic state reconstruction
-- Explainable behavior analysis primitives
+- immutable event stream storage
+- deterministic state reconstruction
+- explainable behavior analysis primitives
 
 ---
 
 ## Future Work
 
-- Formalize a minimal event model and schema conventions
-- Define deterministic projection patterns
-- Establish evaluation criteria for explainability
-- Publish reference experiments on synthetic and real event data
+Planned exploration areas include:
+
+- formalizing a minimal event model and schema conventions
+- defining deterministic projection patterns
+- establishing evaluation criteria for explainability
+- publishing reference experiments on synthetic and real event datasets
+- investigating AI-driven analysis over structured event histories
 
 ---
 
 ## Website
 
-Website: https://tartesium.com
+https://tartesium.com
 
 ---
 
@@ -150,4 +222,5 @@ Website: https://tartesium.com
 
 Antonio Cala Hurtado  
 
-LinkedIn: https://www.linkedin.com/in/antoniocalahurtado/
+LinkedIn:  
+https://www.linkedin.com/in/antoniocalahurtado/
