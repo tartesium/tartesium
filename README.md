@@ -32,6 +32,23 @@ Instead of asking *"what is the current state?"*, the approach asks:
 
 ---
 
+## Live Demo
+
+Tartesium includes a live, business-facing demo that shows how event histories translate into explainable customer behavior and decisions.
+
+**Supermarket demo**
+- Segment-level insights and recommended actions
+- Customer timelines, profiles, and explainable evaluations
+- Global view of behavioral clusters
+
+Demo entry point:
+https://www.tartesium.com/demo/supermarket
+
+Direct demo URL:
+https://tartesium-demo-supermarket.vercel.app
+
+---
+
 ## Why This Project
 
 Most modern systems optimize for:
